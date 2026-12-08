@@ -71,4 +71,4 @@ Charts are saved to `figures/`.
 
 ---
 
-**Vence N'tcha** · M.S. Data Analytics candidate, Indiana Wesleyan University · [More projects](https://github.com/vence6864)
+**Vence N'tcha** · MBA candidate, Data Analytics Specialization, Indiana Wesleyan University · [More projects](https://github.com/vence6864)
